@@ -1,0 +1,26 @@
+{
+  "case_id": "<从 /input/case.json 复制>",
+  "status": "ok | partial | blocked",
+  "summary": "<3–5 句：数据范围、处置、主结果、边界>",
+  "summary_statistics": {
+    "concrete_sample": {
+      "numeric": {"cement": {"n": 24, "missing": 0, "mean": 0.0, "median": 0.0, "std": 0.0, "min": 0.0, "max": 0.0, "q1": 0.0, "q3": 0.0, "iqr": 0.0, "skewness": 0.0, "kurtosis": 0.0, "ci95_mean": [0.0, 0.0]}},
+      "categorical": {"species": [{"value": "setosa", "n": 10}]},
+      "n_rows": 24
+    }
+  },
+  "statistical_tests": {
+    "group_comparisons": [
+      {"comparison": "A vs B", "test": "Mann-Whitney U", "group": "species", "numeric": "sepal_length", "n1": 10, "n2": 10, "p_value": 0.0, "p_adjusted": 0.0, "correction": "bonferroni", "effect_size": 0.0, "measure": "Cliff's delta"}
+    ],
+    "notes": ["<处置缺失/异常/重复的说明>"]
+  },
+  "correlation_analysis": [
+    {"pair": ["cement", "strength"], "n": 24, "method": "pearson", "r": 0.0, "p_value": 0.0, "ci95": [0.0, 0.0], "p_adjusted": 0.0, "correction": "fdr_bh"}
+  ],
+  "conclusions": "<统计结论：差异方向、显著性、效应量、相关强弱、限制>",
+  "sources": [{"type": "table", "name": "<名>", "file": "<相对路径>", "path": "<绝对路径>"}],
+  "uncertainty": [],
+  "gaps": [{"field": "<contract 字段名>", "reason": "<材料未提供 X>"}],
+  "artifacts": ["statistical_report.md"]
+}

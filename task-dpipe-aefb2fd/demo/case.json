@@ -1,0 +1,10 @@
+{
+  "case_id": "demo-dpipe-aefb2fd",
+  "title": "多步数据分析编排（示例）",
+  "description": "导入→核对字段→清洗→统计→出图→报告 全程留痕（自建示例，非竞赛数据）",
+  "output_contract": {
+    "final_report": {"type": "string", "required": true},
+    "step_log": {"type": "object", "required": true},
+    "analysis_summary": {"type": "string", "required": true}
+  }
+}

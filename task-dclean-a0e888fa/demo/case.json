@@ -1,0 +1,11 @@
+{
+  "case_id": "demo-dclean-a0e888fa",
+  "title": "城市空气质量季度汇总表清洗（示例）",
+  "description": "对含编码故障/缺失/重复/单位故障的汇总表做清洗并产出质量报告（自建示例，非竞赛数据）",
+  "output_contract": {
+    "cleaned_table": {"type": "path_or_table", "required": true},
+    "cleaning_rules": {"type": "list", "required": true},
+    "data_quality_report": {"type": "string", "required": true},
+    "change_log": {"type": "list", "required": true}
+  }
+}

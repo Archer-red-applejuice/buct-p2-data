@@ -1,0 +1,30 @@
+{
+  "case_id": "<从 /input/case.json 复制>",
+  "status": "ok | partial | blocked",
+  "summary": "<3–5 句：图表范围、结构匹配、编码图注、导出情况>",
+  "charts": [
+    {
+      "status": "ok",
+      "title": "Sepal width vs length",
+      "chart_type": "scatter",
+      "x": "sepal_length",
+      "y": "sepal_width",
+      "color": "species",
+      "x_type": "continuous",
+      "y_type": "continuous",
+      "source": "iris_sample.csv",
+      "svg": "fig_02_sepal_width_vs_sepal_length.svg",
+      "png": "fig_02_sepal_width_vs_sepal_length.png",
+      "error": null
+    }
+  ],
+  "figure_files": [
+    {"file": "fig_02_sepal_width_vs_sepal_length.svg", "format": "svg"},
+    {"file": "fig_02_sepal_width_vs_sepal_length.png", "format": "png"}
+  ],
+  "chart_methodology": "<每张图：图表类型→结构依据→编码/图注/单位/样本量→数据来源>",
+  "sources": [{"type": "table", "name": "<名>", "file": "<相对路径>", "path": "<绝对路径>"}],
+  "uncertainty": [],
+  "gaps": [{"field": "<contract 字段名>", "reason": "<材料未提供 X>"}],
+  "artifacts": ["fig_*.svg", "fig_*.png"]
+}

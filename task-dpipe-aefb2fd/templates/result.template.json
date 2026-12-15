@@ -1,0 +1,19 @@
+{
+  "case_id": "<从 /input/case.json 复制>",
+  "status": "ok | partial | blocked",
+  "summary": "<3–5 句：六步概况、数据范围、主结果、降级点>",
+  "final_report": "<整合报告 markdown：执行步骤/数据处置/描述统计/组间比较/相关性/图件/口径与限制>",
+  "step_log": [
+    {"step": "import", "status": "ok", "detail": "读取表 X (N 行 × M 列)", "source": "x.csv"},
+    {"step": "verify_fields", "status": "ok", "detail": "数值/分类列核对"},
+    {"step": "clean", "status": "ok", "detail": "去重/缺失标注"},
+    {"step": "statistics", "status": "ok", "detail": "描述统计完成"},
+    {"step": "figure", "status": "ok", "detail": "图 → fig.svg"},
+    {"step": "report", "status": "ok", "detail": "final_report.md 写入"}
+  ],
+  "analysis_summary": "<一段话总结：表数、比较项数、相关对数、图件数>",
+  "sources": [{"type": "table", "name": "<名>", "file": "<相对路径>", "path": "<绝对路径>"}],
+  "uncertainty": [],
+  "gaps": [{"field": "<contract 字段名>", "reason": "<材料未提供 X>"}],
+  "artifacts": ["final_report.md", "dpipe_*.svg", "dpipe_*.png"]
+}

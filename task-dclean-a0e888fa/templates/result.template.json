@@ -1,0 +1,36 @@
+{
+  "case_id": "<从 /input/case.json 复制>",
+  "status": "ok | partial | blocked",
+  "summary": "<3–5 句：数据范围、主要故障、清洗动作、遗留问题>",
+  "cleaned_table": {
+    "columns": ["<字段名>", "..."],
+    "n_rows": 0,
+    "path": "cleaned_000.csv",
+    "note": "<去重/编码修复后行数口径>"
+  },
+  "cleaning_rules": [
+    {
+      "rule_id": "enc_repair | dedup | unit_convert | missing_annotate | ...",
+      "field": "<作用字段或 ALL>",
+      "action": "<动作>",
+      "condition": "<触发条件>",
+      "source": "qc_rules.md:12 或 dictionary.md:3"
+    }
+  ],
+  "data_quality_report": "<数据质量报告 markdown：每表缺失/重复/异常/遗留问题>",
+  "change_log": [
+    {
+      "rule_id": "enc_repair",
+      "field": "city",
+      "action": "encoding_repair",
+      "before": "SÃ£o Paulo",
+      "after": "São Paulo",
+      "count": 6,
+      "source": "dictionary.md:12"
+    }
+  ],
+  "sources": [{"type": "table|document", "name": "<名>", "file": "<相对路径>", "path": "<绝对路径>"}],
+  "uncertainty": ["<不确定或待确认点>"],
+  "gaps": [{"field": "<contract 字段名>", "reason": "<材料未提供 X / 无法确定>"}],
+  "artifacts": ["cleaned_000.csv", "cleaning_log.jsonl", "cleaning_rules.md", "data_quality_report.md"]
+}

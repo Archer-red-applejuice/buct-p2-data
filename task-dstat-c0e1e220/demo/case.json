@@ -1,0 +1,11 @@
+{
+  "case_id": "demo-dstat-c0e1e220",
+  "title": "UCI 数据集描述统计与差异检验（示例）",
+  "description": "对自建 UCI 风格样例数据做描述统计、组间比较与相关性（自建示例，非竞赛数据）",
+  "output_contract": {
+    "summary_statistics": {"type": "object", "required": true},
+    "statistical_tests": {"type": "object", "required": true},
+    "correlation_analysis": {"type": "object", "required": true},
+    "conclusions": {"type": "string", "required": true}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "case_id": "demo-dviz-9562cc8d",
+  "title": "UCI 数据可视化（示例）",
+  "description": "对自建样例数据绘制与结构匹配的图并导出 SVG+PNG（自建示例，非竞赛数据）",
+  "output_contract": {
+    "charts": {"type": "object", "required": true},
+    "figure_files": {"type": "object", "required": true},
+    "chart_methodology": {"type": "string", "required": true}
+  }
+}
